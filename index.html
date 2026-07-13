@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+</head>
+<body>
+<title>Calentamiento WhatsApp — Webinar 14 de julio</title>
+<style>
+  :root {
+    --ground: #EFF3EF;
+    --surface: #FFFFFF;
+    --ink: #14201C;
+    --ink-soft: #5C6D66;
+    --ink-faint: #8A9992;
+    --rule: #DBE3DD;
+    --accent: #0B6E5B;
+    --accent-ink: #FFFFFF;
+    --accent-soft: #DBEBE4;
+    --live: #A93A1C;
+    --live-soft: #F6E3DB;
+    --bubble: #E6F2DF;
+    --bubble-rule: #D2E4C8;
+    --shadow: 0 1px 2px rgba(20, 32, 28, .06), 0 8px 24px -16px rgba(20, 32, 28, .3);
+
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0C1411;
+      --surface: #131E1A;
+      --ink: #E3EBE7;
+      --ink-soft: #90A29A;
+      --ink-faint: #6B7C75;
+      --rule: #223129;
+      --accent: #46C4A2;
+      --accent-ink: #06231C;
+      --accent-soft: #16332B;
+      --live: #EC7A50;
+      --live-soft: #33201A;
+      --bubble: #123F34;
+      --bubble-rule: #1B5648;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px -16px rgba(0, 0, 0, .8);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #0C1411;
+    --surface: #131E1A;
+    --ink: #E3EBE7;
+    --ink-soft: #90A29A;
+    --ink-faint: #6B7C75;
+    --rule: #223129;
+    --accent: #46C4A2;
+    --accent-ink: #06231C;
+    --accent-soft: #16332B;
+    --live: #EC7A50;
+    --live-soft: #33201A;
+    --bubble: #123F34;
+    --bubble-rule: #1B5648;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px -16px rgba(0, 0, 0, .8);
+  }
+  :root[data-theme="light"] {
+    --ground: #EFF3EF;
+    --surface: #FFFFFF;
+    --ink: #14201C;
+    --ink-soft: #5C6D66;
+    --ink-faint: #8A9992;
+    --rule: #DBE3DD;
+    --accent: #0B6E5B;
+    --accent-ink: #FFFFFF;
+    --accent-soft: #DBEBE4;
+    --live: #A93A1C;
+    --live-soft: #F6E3DB;
+    --bubble: #E6F2DF;
+    --bubble-rule: #D2E4C8;
+    --shadow: 0 1px 2px rgba(20, 32, 28, .06), 0 8px 24px -16px rgba(20, 32, 28, .3);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px 96px;
+  }
+
+  /* ---------- masthead ---------- */
+
+  header.masthead {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(30px, 5.5vw, 42px);
+    line-height: 1.12;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+    margin: 0 0 16px;
+  }
+  .standfirst {
+    margin: 0;
+    max-width: 56ch;
+    color: var(--ink-soft);
+    font-size: 16px;
+  }
+  .standfirst strong { color: var(--ink); font-weight: 600; }
+
+  /* ---------- horarios ---------- */
+
+  .clocks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .clocks li {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    padding: 7px 12px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    font-size: 13px;
+  }
+  .clocks b {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    letter-spacing: -.01em;
+  }
+  .clocks span { font-size: 14px; letter-spacing: .06em; }
+
+  /* ---------- link status ---------- */
+
+  .linkstate {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 32px 0 0;
+    padding: 14px 16px;
+    background: var(--live-soft);
+    border: 1px solid var(--live);
+    border-radius: 12px;
+    font-size: 14px;
+    color: var(--live);
+  }
+  .linkstate.ready {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .linkstate b { font-weight: 700; }
+  .linkstate p { margin: 0; }
+  .linkstate .url {
+    font-family: var(--mono);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+  .linkstate code {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  button {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: 1px solid var(--rule);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: background .12s ease, border-color .12s ease, color .12s ease;
+  }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  button.primary:hover { filter: brightness(1.08); color: var(--accent-ink); }
+
+  /* ---------- day sections ---------- */
+
+  .day {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 52px 0 24px;
+  }
+  .day h2 {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+    white-space: nowrap;
+  }
+  .day .line { flex: 1; height: 1px; background: var(--rule); }
+  .day .count {
+    font-size: 12px;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  /* ---------- message cards ---------- */
+
+  .msgs { display: flex; flex-direction: column; gap: 16px; }
+
+  .msg {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: var(--shadow);
+    transition: opacity .2s ease;
+  }
+  .msg.sent { opacity: .45; }
+  .msg.sent:hover { opacity: 1; }
+
+  .msg-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .time {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .msg.urgent .time { background: var(--live-soft); color: var(--live); }
+  .role {
+    font-size: 13px;
+    color: var(--ink-soft);
+    flex: 1;
+    min-width: 120px;
+  }
+  .pair {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    border: 1px dashed var(--rule);
+    border-radius: 999px;
+    padding: 3px 8px;
+    white-space: nowrap;
+  }
+
+  /* the bubble */
+  .bubble {
+    position: relative;
+    background: var(--bubble);
+    border: 1px solid var(--bubble-rule);
+    border-radius: 10px 10px 10px 2px;
+    padding: 12px 14px;
+    font-size: 15px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .bubble strong { font-weight: 700; }
+
+  .attach {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    margin-top: 10px;
+    padding: 10px 12px;
+    border: 1px dashed var(--live);
+    border-radius: 8px;
+    background: var(--live-soft);
+    color: var(--live);
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .msg-foot {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .copy {
+    flex: none;
+    min-height: 44px;
+    padding-inline: 20px;
+  }
+  .copy.done {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .check {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-left: auto;
+    min-height: 44px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    cursor: pointer;
+    user-select: none;
+  }
+  .check input { accent-color: var(--accent); width: 18px; height: 18px; cursor: pointer; }
+
+  .missing-link {
+    font-size: 12px;
+    color: var(--live);
+    font-weight: 600;
+  }
+
+  /* Plan C: raw text, selectable by hand. Only shown when the clipboard is blocked. */
+  .raw {
+    display: none;
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    font-family: var(--mono);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+    background: var(--ground);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    resize: vertical;
+    -webkit-user-select: text;
+    user-select: text;
+  }
+  .msg.manual .raw { display: block; }
+  .msg.manual .raw-hint {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .raw-hint { display: none; }
+
+  /* ---------- mobile ---------- */
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 14px 72px; }
+    header.masthead { padding: 36px 0 22px; }
+    .day { margin: 40px 0 18px; }
+    .day .count { display: none; }
+    .msg { padding: 14px; }
+    .bubble { font-size: 15px; }
+    .copy { flex: 1; }
+    .msg-foot { gap: 8px; }
+  }
+
+  /* ---------- notes ---------- */
+
+  .notes {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+  }
+  .notes h2 {
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 16px;
+  }
+  .notes ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 12px; }
+  .notes li { color: var(--ink-soft); }
+  .notes b { color: var(--ink); font-weight: 600; }
+  .notes code {
+    font-family: var(--mono);
+    font-size: 13px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+
+  /* toast */
+  #toast {
+    position: fixed;
+    left: 50%;
+    bottom: 28px;
+    transform: translate(-50%, 20px);
+    background: var(--ink);
+    color: var(--ground);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 11px 18px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .18s ease, transform .18s ease;
+    z-index: 50;
+  }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Guion de grupo · Lu</p>
+    <h1>Calentamiento del webinar</h1>
+    <p class="standfirst">
+      Doce mensajes en orden, de hoy al minuto 15 del vivo. Tocá <strong>Copiar</strong> y pegá en el grupo tal cual:
+      ya viene con la negrita y los saltos de línea puestos. <strong>El link no sale antes de las 6:45 PM.</strong>
+    </p>
+    <ul class="clocks">
+      <li><b>7:00 PM</b> <span>🇺🇸 🇻🇪 🇨🇱 🇩🇴</span></li>
+      <li><b>6:00 PM</b> <span>🇨🇴 🇵🇪 🇪🇨</span></li>
+      <li><b>5:00 PM</b> <span>🇲🇽</span></li>
+      <li><b>8:00 PM</b> <span>🇦🇷</span></li>
+    </ul>
+  </header>
+
+  <div class="linkstate" id="linkstate"></div>
+
+  <section>
+    <div class="day">
+      <h2>Hoy — lunes 13</h2>
+      <span class="line"></span>
+      <span class="count">4 mensajes · 12:00 PM → 9:00 PM</span>
+    </div>
+    <div class="msgs" id="day1"></div>
+  </section>
+
+  <section>
+    <div class="day">
+      <h2>Mañana — martes 14</h2>
+      <span class="line"></span>
+      <span class="count">8 mensajes · 11:00 AM → 7:15 PM</span>
+    </div>
+    <div class="msgs" id="day2"></div>
+  </section>
+
+  <section class="notes">
+    <h2>Cómo se manda</h2>
+    <ul>
+      <li>Los mensajes marcados <b>2A / 2B</b> y <b>4A / 4B</b> van <b>separados por un minuto</b>. No los pegues juntos.</li>
+      <li><b>El link recién sale a las 6:45 PM.</b> Antes de esa hora no se comparte con nadie.</li>
+      <li>Marcá <b>Enviado</b> a medida que los vas mandando, así no se te pierde ninguno.</li>
+    </ul>
+  </section>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // Cuando exista el link del vivo, va acá. Los tres últimos mensajes lo toman solos.
+  const LIVE_LINK = "";
+
+  const MESSAGES = [
+    {
+      id: 1, day: 1, time: "12:00 PM", role: "La oportunidad",
+      text: `Quiero contarte por qué armamos la clase de mañana.
+
+Estos últimos meses me pasó algo raro: cada vez más negocios me escriben pidiendo lo mismo. Quieren usar IA, saben que la necesitan, y no tienen idea de por dónde empezar ni a quién contratarle.
+
+Del otro lado hay poquísima gente que sepa resolvérselos.
+
+Eso es una ventana. Y las ventanas no quedan abiertas para siempre.
+
+Mañana te muestro cómo se construye un negocio ahí adentro.
+
+📅 *Mañana martes, 7:00 PM* 🇺🇸`
+    },
+    {
+      id: 2, day: 1, time: "5:00 PM", role: "La falsa creencia", pair: "2A",
+      text: `*"Diego, para esto hay que saber programar."*
+
+Es lo que más me escriben. Y es falso.
+
+Yo llegué a Estados Unidos con 200 dólares y un carro que también era mi casa. Manejé Uber, pinté paredes, hice lo que hubo que hacer.
+
+No tengo estudios de tecnología. No sé programar y nunca aprendí.
+
+Lo que sí aprendí fue otra cosa: a mirar un negocio, ver dónde pierde plata o tiempo, y usar IA para resolverlo.
+
+Eso es lo que la gente paga. Nadie paga código. Pagan soluciones.`
+    },
+    {
+      id: 3, day: 1, time: "+1 min", role: "El mapa de 3 fases", pair: "2B",
+      text: `Ese cambio de cabeza es lo que me llevó a *+$500.000 USD* el año pasado.
+
+Mañana te doy el mapa completo. Son 3 fases:
+
+1️⃣ Aprender lo justo y crear UNA solución que alguien pague
+2️⃣ Encontrar a quién ayudar y venderle
+3️⃣ Delegar, automatizar y conseguir tu aliado
+
+Y mi socio Agustín va a poner los agentes a trabajar *EN VIVO*. No contados. Funcionando.
+
+📅 *Mañana, 7:00 PM* 🇺🇸`
+    },
+    {
+      id: 4, day: 1, time: "9:00 PM", role: "El regalo + pedido de reacción",
+      text: `Una cosa antes de que cierres el día.
+
+Mañana, al final de la clase, *regalamos los mismos agentes* que vas a ver funcionando en vivo. Los mismos que usamos nosotros en la agencia.
+
+Gratis. Sin letra chica.
+
+Pero solo para quien esté en vivo *hasta el final*. No los mando después ni por privado al que no estuvo.
+
+✋ *Si vas a estar mañana, reacciona a este mensaje.*
+
+Así te mando el link directo por aquí apenas abramos.`
+    },
+    {
+      id: 5, day: 2, time: "11:00 AM", role: "Hoy es el día — 8 h antes", pair: "4A",
+      text: `*HOY es el día* ☀️
+
+En unas horas te muestro cómo se gana dinero real con IA sin ser técnico.
+
+⏰ *7:00 PM* 🇺🇸 🇻🇪 🇨🇱 🇩🇴
+⏰ *6:00 PM* 🇨🇴 🇵🇪 🇪🇨
+⏰ *5:00 PM* 🇲🇽
+⏰ *8:00 PM* 🇦🇷
+
+✋ Reacciona si vas a estar y te paso el link por aquí.`
+    },
+    {
+      id: 6, day: 2, time: "+1 min", role: "Los cuatro agentes", pair: "4B",
+      text: `Lo que vas a ver hoy, todo *en vivo*:
+
+🤖 Un agente que diagnostica cualquier negocio con solo pasarle un link
+🤖 Un agente que te construye la página web de un cliente
+🤖 Un agente que te busca los clientes y te arma la propuesta
+🤖 Un agente que te hace el contenido
+
+Vas a ver el resultado en pantalla. No una diapositiva contándotelo.
+
+Y al final, *los agentes son tuyos*.`
+    },
+    {
+      id: 7, day: 2, time: "3:00 PM", role: "Agenda de la clase — 4 h antes",
+      text: `*Faltan 4 horas.* Así viene armada la clase:
+
+🔹 Por qué esta es la mejor oportunidad de la década (y cómo la entendí yo)
+🔹 Agustín pone los agentes a trabajar en vivo — esta es la parte que le vuela la cabeza a todo el mundo
+🔹 Cómo escalas esto sin volverte empleado de tu propio negocio
+
+Mi objetivo es que salgas con un mapa claro, no con inspiración que se te pasa mañana.
+
+Ten algo a mano para tomar notas.
+
+⏰ *HOY 7:00 PM* 🇺🇸 · El link lo suelto aquí 15 minutos antes.`
+    },
+    {
+      id: 8, day: 2, time: "6:00 PM", role: "Urgencia — 1 h antes", urgent: true,
+      text: `⏳ *Falta 1 hora.*
+
+Un dato para que lo pienses mientras tanto:
+
+Casi todo el mundo usa la IA para escribir un correo o resumir un texto. Un puñado muy chiquito la usa para vender soluciones y facturar miles al mes.
+
+La diferencia entre un grupo y el otro no es talento. Tampoco es saber programar.
+
+Es tener el mapa.
+
+Eso es lo que te doy hoy.
+
+📍 *7:00 PM* 🇺🇸 — deja el celular y siéntate en la computadora. Vale la pena.`
+    },
+    {
+      id: 9, day: 2, time: "6:20 PM", role: "Preparación — 40 min antes", urgent: true,
+      text: `⏳ *Faltan 40 minutos.*
+
+Ya estoy conectado terminando de preparar todo. ¿Tú estás listo?
+
+Tres cosas para que le saques el jugo:
+
+✅ Ponte en la computadora, no en el celular
+✅ Ten a mano dónde tomar notas
+✅ Búscate un lugar sin distracciones
+
+El link lo suelto aquí en un rato. No te muevas.`
+    },
+    {
+      id: 10, day: 2, time: "6:45 PM", role: "El link — 15 min antes", urgent: true, needsLink: true,
+      text: `🔴 *Arrancamos en 15 minutos.*
+
+Aquí está el link 👇
+
+[LINK]
+
+Entra ahora y saluda en el chat, así te veo.
+
+Recuerda: los agentes se entregan *al final* y solo para quien esté en vivo. No te salgas antes.`
+    },
+    {
+      id: 11, day: 2, time: "6:55 PM", role: "Abrimos la sala — 5 min antes", urgent: true, needsLink: true,
+      text: `🔴 *YA ESTAMOS ADENTRO*
+
+Entra ahora y ve saludando en el chat 👇
+
+[LINK]
+
+Arrancamos en 5 minutos, en punto. No quiero que te pierdas la primera parte.`
+    },
+    {
+      id: 12, day: 2, time: "7:15 PM", role: "Último llamado — 15 min después", urgent: true, needsLink: true,
+      attach: "Adjuntá una captura de la pantalla en vivo junto con este mensaje.",
+      text: `Llevamos 15 minutos en vivo y todavía no llegamos a la mejor parte.
+
+En un rato Agustín pone los agentes a trabajar en pantalla y ahí se le acomoda la cabeza a todo el mundo.
+
+¿De verdad te lo vas a perder?
+
+[LINK]`
+    }
+  ];
+
+  const STORE_SENT = "aibx-webinar-sent";
+  const liveLink = LIVE_LINK.trim();
+
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  // WhatsApp renders *text* as bold. Show it that way; copy the raw asterisks.
+  const renderBold = (s) => esc(s).replace(/\*([^*\n]+)\*/g, "<strong>$1</strong>");
+
+  const resolve = (text) => text.replace(/\[LINK\]/g, liveLink || "[LINK]");
+
+  const toastEl = document.getElementById("toast");
+  let toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1900);
+  }
+
+  function loadSent() {
+    try { return new Set(JSON.parse(localStorage.getItem(STORE_SENT) || "[]")); }
+    catch { return new Set(); }
+  }
+  function saveSent(set) {
+    try { localStorage.setItem(STORE_SENT, JSON.stringify([...set])); } catch {}
+  }
+
+  const sent = loadSent();
+
+  function build() {
+    document.getElementById("day1").innerHTML = "";
+    document.getElementById("day2").innerHTML = "";
+
+    MESSAGES.forEach((m) => {
+      const card = document.createElement("article");
+      card.className = "msg" + (m.urgent ? " urgent" : "") + (sent.has(m.id) ? " sent" : "");
+
+      const body = resolve(m.text);
+      const pending = m.needsLink && !liveLink;
+
+      card.innerHTML = `
+        <div class="msg-head">
+          <span class="time">${esc(m.time)}</span>
+          <span class="role">${esc(m.role)}</span>
+          ${m.pair ? `<span class="pair">Mensaje ${esc(m.pair)}</span>` : ""}
+        </div>
+        <div class="bubble">${renderBold(body)}</div>
+        ${m.attach ? `<div class="attach"><span>📎</span><span>${esc(m.attach)}</span></div>` : ""}
+        <div class="msg-foot">
+          <button class="copy" data-id="${m.id}">Copiar</button>
+          ${pending ? `<span class="missing-link">Ojo: todavía dice [LINK]</span>` : ""}
+          <label class="check">
+            <input type="checkbox" data-check="${m.id}" ${sent.has(m.id) ? "checked" : ""} />
+            Enviado
+          </label>
+        </div>
+        <div class="raw-hint"><span>👇</span><span>Tu navegador no deja copiar solo. Mantené presionado el texto de abajo, "Seleccionar todo" y copiá.</span></div>
+        <textarea class="raw" readonly rows="${body.split("\n").length + 1}" aria-label="Texto del mensaje para copiar a mano">${esc(body)}</textarea>`;
+
+      document.getElementById(m.day === 1 ? "day1" : "day2").appendChild(card);
+    });
+  }
+
+  const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  // Plan A: async clipboard. Blocked inside some iframes and on older mobile browsers.
+  // Plan B: execCommand on an off-screen textarea — old, deprecated, works where A doesn't.
+  // Plan C (in the click handler): give up and hand her the raw text, pre-selected.
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(text); return true; } catch {}
+    }
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;";
+    document.body.appendChild(ta);
+    const sel = document.getSelection();
+    const prev = sel && sel.rangeCount ? sel.getRangeAt(0) : null;
+    let ok = false;
+    try {
+      if (isIOS()) {
+        // iOS ignores .select() on a readonly textarea; it needs a real Range.
+        ta.contentEditable = "true";
+        ta.readOnly = false;
+        const range = document.createRange();
+        range.selectNodeContents(ta);
+        sel.removeAllRanges();
+        sel.addRange(range);
+        ta.setSelectionRange(0, text.length);
+      } else {
+        ta.select();
+      }
+      ok = document.execCommand("copy");
+    } catch {}
+    ta.remove();
+    if (prev && sel) { sel.removeAllRanges(); sel.addRange(prev); }
+    return ok;
+  }
+
+  document.addEventListener("click", async (e) => {
+    const btn = e.target.closest(".copy");
+    if (!btn) return;
+    const m = MESSAGES.find((x) => x.id === Number(btn.dataset.id));
+    const card = btn.closest(".msg");
+    const ok = await copyText(resolve(m.text));
+
+    if (ok) {
+      card.classList.remove("manual");
+      btn.textContent = "Copiado ✓";
+      btn.classList.add("done");
+      setTimeout(() => { btn.textContent = "Copiar"; btn.classList.remove("done"); }, 1600);
+      return;
+    }
+
+    // Plan C — reveal the raw text and select it so she only has to hit "Copiar" del sistema.
+    card.classList.add("manual");
+    const raw = card.querySelector(".raw");
+    raw.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    raw.focus();
+    raw.setSelectionRange(0, raw.value.length);
+    toast("Copiá el texto de abajo a mano");
+  });
+
+  document.addEventListener("change", (e) => {
+    const box = e.target.closest("[data-check]");
+    if (!box) return;
+    const id = Number(box.dataset.check);
+    box.checked ? sent.add(id) : sent.delete(id);
+    saveSent(sent);
+    box.closest(".msg").classList.toggle("sent", box.checked);
+  });
+
+  const state = document.getElementById("linkstate");
+  if (liveLink) {
+    state.classList.add("ready");
+    state.innerHTML = `<span>🟢</span><p><b>Link del vivo cargado.</b> Ya está puesto en los tres últimos mensajes.<br><span class="url">${esc(liveLink)}</span></p>`;
+  } else {
+    state.innerHTML = `<span>⚠️</span><p><b>El link del vivo todavía no está.</b> En los tres últimos mensajes vas a ver <code>[LINK]</code>. Apenas Agustín lo tenga, esta misma página queda actualizada: refrescá y va a aparecer solo.</p>`;
+  }
+
+  build();
+</script>
+
+</body>
+</html>
