@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Nutrición 5 días antes — Webinar 14 de julio</title>
+<style>
+  :root {
+    --ground: #EFF3EF;
+    --surface: #FFFFFF;
+    --ink: #14201C;
+    --ink-soft: #5C6D66;
+    --ink-faint: #8A9992;
+    --rule: #DBE3DD;
+    --accent: #0B6E5B;
+    --accent-ink: #FFFFFF;
+    --accent-soft: #DBEBE4;
+    --live: #A93A1C;
+    --live-soft: #F6E3DB;
+    --amber: #9A6B12;
+    --amber-soft: #F3E7CE;
+    --bubble: #E6F2DF;
+    --bubble-rule: #D2E4C8;
+    --shadow: 0 1px 2px rgba(20, 32, 28, .06), 0 8px 24px -16px rgba(20, 32, 28, .3);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0C1411; --surface: #131E1A; --ink: #E3EBE7; --ink-soft: #90A29A;
+      --ink-faint: #6B7C75; --rule: #223129; --accent: #46C4A2; --accent-ink: #06231C;
+      --accent-soft: #16332B; --live: #EC7A50; --live-soft: #33201A;
+      --amber: #D6A64C; --amber-soft: #2E2413;
+      --bubble: #123F34; --bubble-rule: #1B5648;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -16px rgba(0,0,0,.8);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #0C1411; --surface: #131E1A; --ink: #E3EBE7; --ink-soft: #90A29A;
+    --ink-faint: #6B7C75; --rule: #223129; --accent: #46C4A2; --accent-ink: #06231C;
+    --accent-soft: #16332B; --live: #EC7A50; --live-soft: #33201A;
+    --amber: #D6A64C; --amber-soft: #2E2413;
+    --bubble: #123F34; --bubble-rule: #1B5648;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -16px rgba(0,0,0,.8);
+  }
+  :root[data-theme="light"] {
+    --ground: #EFF3EF; --surface: #FFFFFF; --ink: #14201C; --ink-soft: #5C6D66;
+    --ink-faint: #8A9992; --rule: #DBE3DD; --accent: #0B6E5B; --accent-ink: #FFFFFF;
+    --accent-soft: #DBEBE4; --live: #A93A1C; --live-soft: #F6E3DB;
+    --amber: #9A6B12; --amber-soft: #F3E7CE;
+    --bubble: #E6F2DF; --bubble-rule: #D2E4C8;
+    --shadow: 0 1px 2px rgba(20,32,28,.06), 0 8px 24px -16px rgba(20,32,28,.3);
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 96px; }
+
+  header.masthead { padding: 56px 0 28px; border-bottom: 1px solid var(--rule); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 5.5vw, 42px); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; margin: 0 0 16px; }
+  .standfirst { margin: 0; max-width: 60ch; color: var(--ink-soft); font-size: 16px; }
+  .standfirst strong { color: var(--ink); font-weight: 600; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; padding: 0; list-style: none; }
+  .legend li { display: flex; align-items: center; gap: 6px; padding: 6px 11px; background: var(--surface); border: 1px solid var(--rule); border-radius: 999px; font-size: 12.5px; color: var(--ink-soft); }
+
+  /* day header */
+  .day { margin: 52px 0 20px; }
+  .day-top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .day-n { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 3px 9px; border-radius: 6px; white-space: nowrap; }
+  .day h2 { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 0; }
+  .day .date { font-size: 14px; color: var(--ink-faint); }
+  .day .belief { margin: 8px 0 0; font-size: 14px; color: var(--ink-soft); }
+  .day .belief b { color: var(--live); font-weight: 600; }
+
+  .parts { display: flex; flex-direction: column; gap: 14px; }
+
+  .part { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 16px; box-shadow: var(--shadow); transition: opacity .2s ease; }
+  .part.sent { opacity: .45; }
+  .part.sent:hover { opacity: 1; }
+
+  .part-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; letter-spacing: .02em; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+  .badge.texto   { background: var(--bubble); color: var(--accent); }
+  .badge.video   { background: var(--live-soft); color: var(--live); }
+  .badge.recurso { background: var(--accent-soft); color: var(--accent); }
+  .badge.encuesta{ background: var(--amber-soft); color: var(--amber); }
+  .badge.caso    { background: var(--amber-soft); color: var(--amber); }
+  .badge.ejercicio { background: var(--accent-soft); color: var(--accent); }
+  .part-label { font-size: 13px; color: var(--ink-soft); flex: 1; min-width: 120px; }
+
+  .bubble { position: relative; background: var(--bubble); border: 1px solid var(--bubble-rule); border-radius: 10px 10px 10px 2px; padding: 12px 14px; font-size: 15px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .bubble strong { font-weight: 700; }
+
+  /* brief = instruction to record, not a message to send */
+  .brief { display: flex; gap: 9px; padding: 12px 14px; border: 1px dashed var(--live); border-radius: 10px; background: var(--live-soft); color: var(--live); font-size: 13.5px; line-height: 1.5; }
+  .brief b { font-weight: 700; }
+
+  .resource { display: flex; align-items: center; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .res-chip { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 8px; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); background: var(--accent-soft); }
+  .res-chip:hover { filter: brightness(1.05); }
+  .res-chip.todo { border-style: dashed; border-color: var(--amber); color: var(--amber); background: var(--amber-soft); }
+
+  .part-foot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+  button { font-family: inherit; font-size: 13px; font-weight: 600; border-radius: 8px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); padding: 10px 14px; cursor: pointer; transition: background .12s, border-color .12s, color .12s; }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .copy { flex: none; min-height: 44px; padding-inline: 20px; }
+  .copy.done { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .check { display: flex; align-items: center; gap: 7px; margin-left: auto; min-height: 44px; font-size: 13px; color: var(--ink-soft); cursor: pointer; user-select: none; }
+  .check input { accent-color: var(--accent); width: 18px; height: 18px; cursor: pointer; }
+
+  .raw { display: none; width: 100%; margin-top: 10px; padding: 12px; font-family: var(--mono); font-size: 14px; line-height: 1.5; color: var(--ink); background: var(--ground); border: 1px solid var(--accent); border-radius: 8px; resize: vertical; -webkit-user-select: text; user-select: text; }
+  .part.manual .raw { display: block; }
+  .part.manual .raw-hint { display: flex; gap: 6px; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--accent); }
+  .raw-hint { display: none; }
+
+  /* handoff */
+  .handoff { margin-top: 20px; padding: 20px; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 12px; }
+  .handoff p { margin: 0 0 12px; color: var(--ink); }
+  .handoff a { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; color: var(--accent-ink); background: var(--accent); padding: 11px 18px; border-radius: 8px; min-height: 44px; }
+  .handoff a:hover { filter: brightness(1.08); }
+
+  .notes { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--rule); }
+  .notes h2 { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 0 0 16px; }
+  .notes ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 12px; }
+  .notes li { color: var(--ink-soft); }
+  .notes b { color: var(--ink); font-weight: 600; }
+
+  #toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); background: var(--ink); color: var(--ground); font-size: 14px; font-weight: 600; padding: 11px 18px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s; z-index: 50; }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 14px 72px; }
+    header.masthead { padding: 36px 0 22px; }
+    .day { margin: 40px 0 16px; }
+    .part { padding: 14px; }
+    .copy { flex: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Nutrición · 5 días antes</p>
+    <h1>Antes del webinar</h1>
+    <p class="standfirst">
+      Un toque por día, de jueves a domingo, para que la gente llegue al martes ya medio convencida.
+      Cada día rompe una idea que los frena y entrega algo útil. Tocá <strong>Copiar</strong> en cada
+      mensaje y pegá en el grupo tal cual. El calentamiento final (lunes + martes) está en la otra página.
+    </p>
+    <ul class="legend">
+      <li>✍️ Texto — se manda tal cual</li>
+      <li>🎥 Video — Diego graba / se adjunta</li>
+      <li>🎁 Recurso — link útil</li>
+      <li>📊 Encuesta</li>
+      <li>✏️ Ejercicio</li>
+    </ul>
+  </header>
+
+  <div id="days"></div>
+
+  <section class="notes">
+    <h2>Cómo se manda</h2>
+    <ul>
+      <li><b>Todo día tiene un texto que se sostiene solo.</b> Si el video de ese día no está grabado, mandá solo el texto: igual se entiende completo.</li>
+      <li><b>Un recurso por día, no dos.</b> Saturar de links quema la secuencia.</li>
+      <li><b>Los 🎥 con fondo naranja son instrucciones para grabar</b>, no mensajes para pegar. El mensaje para pegar siempre es la burbuja verde.</li>
+      <li><b>Horario libre:</b> cualquier momento entre el mediodía y la tarde (hora Miami). Acá importa un toque por día, no el minuto exacto.</li>
+      <li>Marcá <b>Enviado</b> a medida que avanzás, así no se pierde ninguno.</li>
+    </ul>
+  </section>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  const DAYS = [
+    {
+      n: "-5 día", h: "La oportunidad", date: "Jueves 9",
+      belief: 'Rompe: <b>"esto todavía no es para mí"</b>',
+      parts: [
+        { kind: "video", label: "Video de Diego a cámara (30–60 seg)",
+          brief: "Diego cuenta: cada vez más negocios le escriben pidiendo IA y no saben a quién contratar. Demanda enorme, oferta chiquita. \"El martes te muestro cómo entrar.\" + un dato de facturación real como prueba. El texto de abajo va como pie del video." },
+        { kind: "texto", label: "Pie del video — se sostiene solo",
+          text: `Quiero contarte por qué armamos la clase del martes.
+
+Estos meses me pasó algo raro: cada vez más negocios me escriben pidiendo lo mismo. Saben que necesitan IA y no tienen idea de por dónde empezar ni a quién contratarle.
+
+Del otro lado hay poquísima gente que sepa resolvérselos.
+
+Cuando la demanda es enorme y la oferta es chiquita, eso es una oportunidad. Y no dura para siempre.
+
+El martes te muestro cómo se construye un negocio justo ahí adentro.
+
+📅 Martes 14, 7:00 PM 🇺🇸 — ya estás dentro del grupo, no falta nada.` },
+        { kind: "encuesta", label: "Mandar como encuesta de WhatsApp (aparte)",
+          text: `Antes de la clase quiero entenderte mejor. ¿Qué es lo que MÁS te traba hoy con la IA?
+
+🔵 Sé que sirve pero no sé qué vender
+🔵 No sé conseguir clientes
+🔵 Me parece muy técnico
+🔵 No tengo tiempo` }
+      ]
+    },
+    {
+      n: "-4 día", h: "La historia de Diego", date: "Viernes 10",
+      belief: 'Rompe: <b>"él es distinto a mí"</b> — autoridad + que se vean reflejados',
+      parts: [
+        { kind: "texto", label: "La historia en cuatro latidos — protagonista del día",
+          text: `Hoy te quiero contar de dónde vengo, para que sepas con quién estás hablando.
+
+Llegué a Estados Unidos con 200 dólares y un carro que también era mi casa. Manejé Uber, pinté paredes, hice lo que hubo que hacer.
+
+Después armé una agencia de marketing desde cero. Me fue bien… pero el precio fue alto: trabajaba sin parar, sábados enteros, agotado.
+
+Hasta que entendí algo que me cambió todo: el valor no estaba en saber de tecnología. Estaba en usar IA para resolverle problemas reales a los negocios.
+
+Ese cambio de cabeza es lo que me llevó a facturar +$500.000 USD el año pasado.
+
+Y todo lo que aprendí haciéndolo, es lo que te voy a enseñar el martes.` },
+        { kind: "video", label: "Video de apoyo — mandar 1 min después del texto",
+          text: `Si querés ver cómo escalé la agencia antes de la IA, te dejo este video 👇
+
+Es largo, pero te da el contexto completo de dónde salió todo esto.`,
+          resource: { name: "Video: cómo escaló la agencia", url: "https://www.youtube.com/watch?v=3xl2vpj6a5g" } }
+      ]
+    },
+    {
+      n: "-3 día", h: "No necesitás programar", date: "Sábado 11",
+      belief: 'Rompe: <b>"es muy técnico"</b> + entrega una micro-victoria',
+      parts: [
+        { kind: "texto", label: "El reframe — se sostiene solo",
+          text: `Hay una frase que repito todo el tiempo en la academia:
+
+*Las empresas no compran IA. Compran resultados.*
+
+Si una automatización le ahorra tiempo, le consigue clientes o le ordena el caos, ahí está el valor. La IA es solo la herramienta.
+
+Por eso no necesitás saber programar para entrar a esto. Necesitás saber mirar un negocio y ver qué le duele.
+
+El martes te muestro los agentes que hacen el trabajo técnico por vos.` },
+        { kind: "recurso", label: "Recurso — mandar debajo del texto",
+          text: `Y para que no llegues con las manos vacías, te dejo algo para que juegues este finde:
+
+🤖 *GPT "Asesor de Negocios"* — le contás de un negocio y te tira ideas de qué mejorarle con IA. Es el mismo que uso yo para arrancar.
+
+Probalo con un negocio que conozcas y contame en el grupo qué te tiró.`,
+          resource: { name: "GPT Asesor de Negocios", url: "" } },
+        { kind: "video", label: "Opcional — solo si está grabado",
+          brief: "Loom de Agustín, 2 min, mostrando UN agente trabajando. Teaser de lo que se ve en vivo el martes. Si no está, se saltea sin problema." }
+      ]
+    },
+    {
+      n: "-2 día", h: "Sí podés conseguir clientes", date: "Domingo 12",
+      belief: 'Rompe: <b>"no voy a poder venderle a nadie"</b> — prueba social + tarea',
+      parts: [
+        { kind: "caso", label: "El caso real — protagonista del día",
+          text: `La duda que más me llega es esta: "Diego, ¿y cómo consigo clientes?"
+
+Te cuento de Alejandra. Entró sin saber nada técnico. Lo único que hizo distinto fue entender que se puede vender primero y aprender después.
+
+Vendió su primer cliente en menos de 30 días. Sin dominar ninguna herramienta todavía.
+
+No fue magia. Fue tener un método simple y un mapa de qué hacer.
+
+Ese mapa es lo que te doy el martes.` },
+        { kind: "recurso", label: "Recurso — mandar debajo",
+          text: `Si querés ir adelantando el "cómo consigo clientes", te dejo esta guía:
+
+📄 *Cómo conseguir tu primer cliente con IA*`,
+          resource: { name: "Adquisición de Clientes con IA (Gamma)", url: "https://gamma.app/docs/Adquisicion-de-Clientes-con-IA-Conquista-el-Mercado-Digital-nj5uvh1qqf1j9lb" } },
+        { kind: "ejercicio", label: "Ejercicio — mandar aparte, más tarde",
+          text: `Te dejo una tarea chica para el martes 👇
+
+Pensá en un negocio que conozcas bien (el de un amigo, uno del barrio, el tuyo).
+
+Ahora preguntate: ¿qué tarea repetitiva hace todos los días que se podría mejorar con IA?
+
+No busques la idea perfecta. Buscá un problema real.
+
+Llegá con eso al martes y lo trabajamos en vivo.` }
+      ]
+    }
+  ];
+
+  const STORE_SENT = "aibx-nutricion-sent";
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const renderBold = (s) => esc(s).replace(/\*([^*\n]+)\*/g, "<strong>$1</strong>");
+  const BADGE = { texto: "✍️ Texto", video: "🎥 Video", recurso: "🎁 Recurso", encuesta: "📊 Encuesta", caso: "🏆 Caso real", ejercicio: "✏️ Ejercicio" };
+
+  const PARTS = {};
+  const toastEl = document.getElementById("toast");
+  let toastTimer;
+  function toast(m) { toastEl.textContent = m; toastEl.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1900); }
+
+  function loadSent() { try { return new Set(JSON.parse(localStorage.getItem(STORE_SENT) || "[]")); } catch { return new Set(); } }
+  function saveSent(s) { try { localStorage.setItem(STORE_SENT, JSON.stringify([...s])); } catch {} }
+  const sent = loadSent();
+
+  function build() {
+    const root = document.getElementById("days");
+    root.innerHTML = "";
+    DAYS.forEach((day, di) => {
+      const sec = document.createElement("section");
+      sec.className = "day-block";
+      sec.innerHTML = `
+        <div class="day">
+          <div class="day-top">
+            <span class="day-n">${esc(day.n)}</span>
+            <h2>${esc(day.h)}</h2>
+            <span class="date">· ${esc(day.date)}</span>
+          </div>
+          <p class="belief">${day.belief}</p>
+        </div>
+        <div class="parts"></div>`;
+      const parts = sec.querySelector(".parts");
+
+      day.parts.forEach((p, pi) => {
+        const id = `d${di}p${pi}`;
+        const card = document.createElement("article");
+        card.className = "part" + (p.text && sent.has(id) ? " sent" : "");
+
+        const resHtml = p.resource
+          ? `<div class="resource">${
+              p.resource.url
+                ? `<a class="res-chip" href="${esc(p.resource.url)}" target="_blank" rel="noopener">🔗 ${esc(p.resource.name)}</a>`
+                : `<span class="res-chip todo">⚠️ ${esc(p.resource.name)} — completar link</span>`
+            }</div>`
+          : "";
+
+        let inner = `
+          <div class="part-head">
+            <span class="badge ${p.kind}">${BADGE[p.kind]}</span>
+            <span class="part-label">${esc(p.label)}</span>
+          </div>`;
+
+        if (p.brief && !p.text) {
+          inner += `<div class="brief"><span>🎬</span><span><b>Para grabar:</b> ${esc(p.brief)}</span></div>`;
+        } else {
+          PARTS[id] = p.text;
+          inner += `<div class="bubble">${renderBold(p.text)}</div>${resHtml}
+            <div class="part-foot">
+              <button class="copy" data-id="${id}">Copiar</button>
+              <label class="check"><input type="checkbox" data-check="${id}" ${sent.has(id) ? "checked" : ""}/> Enviado</label>
+            </div>
+            <div class="raw-hint"><span>👇</span><span>Tu navegador no deja copiar solo. Mantené presionado el texto, "Seleccionar todo" y copiá.</span></div>
+            <textarea class="raw" readonly rows="${p.text.split("\n").length + 1}" aria-label="Texto para copiar a mano">${esc(p.text)}</textarea>`;
+        }
+
+        card.innerHTML = inner;
+        parts.appendChild(card);
+      });
+      root.appendChild(sec);
+    });
+
+    // handoff
+    const h = document.createElement("section");
+    h.className = "day-block";
+    h.innerHTML = `
+      <div class="day">
+        <div class="day-top"><span class="day-n">-1 día</span><h2>Calentamiento final</h2><span class="date">· Lunes 13 + martes 14</span></div>
+        <p class="belief">Desde el lunes arranca la otra secuencia — esa ya está armada y no se toca.</p>
+      </div>
+      <div class="handoff">
+        <p>El lunes y el martes se manejan con la página de calentamiento (oportunidad → historia → regalo → cuenta regresiva del vivo). La nutrición de estos 5 días entrega ahí.</p>
+        <a href="https://agustin-ruppel.github.io/aibx-guion-1407/" target="_blank" rel="noopener">Abrir el calentamiento final →</a>
+      </div>`;
+    root.appendChild(h);
+  }
+
+  const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(text); return true; } catch {}
+    }
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;";
+    document.body.appendChild(ta);
+    const sel = document.getSelection();
+    const prev = sel && sel.rangeCount ? sel.getRangeAt(0) : null;
+    let ok = false;
+    try {
+      if (isIOS()) {
+        ta.contentEditable = "true"; ta.readOnly = false;
+        const r = document.createRange(); r.selectNodeContents(ta);
+        sel.removeAllRanges(); sel.addRange(r); ta.setSelectionRange(0, text.length);
+      } else { ta.select(); }
+      ok = document.execCommand("copy");
+    } catch {}
+    ta.remove();
+    if (prev && sel) { sel.removeAllRanges(); sel.addRange(prev); }
+    return ok;
+  }
+
+  document.addEventListener("click", async (e) => {
+    const btn = e.target.closest(".copy");
+    if (!btn) return;
+    const id = btn.dataset.id;
+    const card = btn.closest(".part");
+    const ok = await copyText(PARTS[id]);
+    if (ok) {
+      card.classList.remove("manual");
+      btn.textContent = "Copiado ✓"; btn.classList.add("done");
+      setTimeout(() => { btn.textContent = "Copiar"; btn.classList.remove("done"); }, 1600);
+      return;
+    }
+    card.classList.add("manual");
+    const raw = card.querySelector(".raw");
+    raw.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    raw.focus(); raw.setSelectionRange(0, raw.value.length);
+    toast("Copiá el texto de abajo a mano");
+  });
+
+  document.addEventListener("change", (e) => {
+    const box = e.target.closest("[data-check]");
+    if (!box) return;
+    const id = box.dataset.check;
+    box.checked ? sent.add(id) : sent.delete(id);
+    saveSent(sent);
+    box.closest(".part").classList.toggle("sent", box.checked);
+  });
+
+  build();
+</script>
+</body>
+</html>
