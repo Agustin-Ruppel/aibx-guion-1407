@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<title>Nutrición 5 días antes — Webinar 14 de julio</title>
+<title>Nutrición 7 días antes — Webinar 14 de julio</title>
 <style>
   :root {
     --ground: #EFF3EF;
@@ -146,17 +146,22 @@
 
 <div class="wrap">
   <header class="masthead">
-    <p class="eyebrow">Nutrición · 5 días antes</p>
+    <p class="eyebrow">Nutrición · 7 días antes</p>
     <h1>Antes del webinar</h1>
     <p class="standfirst">
-      Un toque por día, de jueves a domingo, para que la gente llegue al martes ya medio convencida.
+      Un toque por día, de martes a domingo (6 días), para que la gente llegue al martes ya medio convencida.
       Cada día rompe una idea que los frena y entrega algo útil. Tocá <strong>Copiar</strong> en cada
       mensaje y pegá en el grupo tal cual. El calentamiento final (lunes + martes) está en la otra página.
     </p>
+    <p class="standfirst" style="margin-top:12px">
+      <strong>Un solo video de Diego en toda la semana</strong> — el de la historia. Un mensaje escrito
+      lo lee más gente que la que abre un video, así que el video se reserva para lo único que conecta
+      de verdad en cámara. El resto es texto + alguna guía útil.
+    </p>
     <ul class="legend">
       <li>✍️ Texto — se manda tal cual</li>
-      <li>🎥 Video — Diego graba / se adjunta</li>
-      <li>🎁 Recurso — link útil</li>
+      <li>🎥 Video — el único de la semana (la historia)</li>
+      <li>🎁 Recurso — guía útil (link)</li>
       <li>📊 Encuesta</li>
       <li>✏️ Ejercicio</li>
     </ul>
@@ -181,23 +186,19 @@
 <script>
   const DAYS = [
     {
-      n: "-5 día", h: "La oportunidad", date: "Jueves 9",
-      belief: 'Rompe: <b>"esto todavía no es para mí"</b>',
+      n: "-7 día", h: "La oportunidad", date: "Martes 7",
+      belief: 'Abre el bucle: por qué AHORA',
       parts: [
-        { kind: "video", label: "Video de Diego a cámara (30–60 seg)",
-          brief: "Diego cuenta: cada vez más negocios le escriben pidiendo IA y no saben a quién contratar. Demanda enorme, oferta chiquita. \"El martes te muestro cómo entrar.\" + un dato de facturación real como prueba. El texto de abajo va como pie del video." },
-        { kind: "texto", label: "Pie del video — se sostiene solo",
-          text: `Quiero contarte por qué armamos la clase del martes.
+        { kind: "texto", label: "El mensaje de apertura — se manda tal cual",
+          text: `Faltan 7 días para la clase y quiero que llegues con la cabeza en el lugar correcto.
 
-Estos meses me pasó algo raro: cada vez más negocios me escriben pidiendo lo mismo. Saben que necesitan IA y no tienen idea de por dónde empezar ni a quién contratarle.
+Estos meses me pasó algo raro: cada vez más negocios me escriben pidiendo IA y no saben a quién contratarle. La demanda es enorme y la gente que sabe resolverlo es poquísima.
 
-Del otro lado hay poquísima gente que sepa resolvérselos.
+Cuando eso pasa, se abre una ventana. Y no dura para siempre.
 
-Cuando la demanda es enorme y la oferta es chiquita, eso es una oportunidad. Y no dura para siempre.
+El martes 14 te muestro cómo se construye un negocio justo ahí adentro.
 
-El martes te muestro cómo se construye un negocio justo ahí adentro.
-
-📅 Martes 14, 7:00 PM 🇺🇸 — ya estás dentro del grupo, no falta nada.` },
+📅 Martes 14, 7:00 PM 🇺🇸 — guárdate la fecha, ya estás dentro del grupo.` },
         { kind: "encuesta", label: "Mandar como encuesta de WhatsApp (aparte)",
           text: `Antes de la clase quiero entenderte mejor. ¿Qué es lo que MÁS te traba hoy con la IA?
 
@@ -208,31 +209,45 @@ El martes te muestro cómo se construye un negocio justo ahí adentro.
       ]
     },
     {
-      n: "-4 día", h: "La historia de Diego", date: "Viernes 10",
-      belief: 'Rompe: <b>"él es distinto a mí"</b> — autoridad + que se vean reflejados',
+      n: "-6 día", h: "Lo que ya se paga", date: "Miércoles 8",
+      belief: 'Rompe: <b>"la IA no da plata de verdad"</b>',
       parts: [
-        { kind: "texto", label: "La historia en cuatro latidos — protagonista del día",
+        { kind: "texto", label: "El mensaje — se sostiene solo",
+          text: `Ayer te hablé de la oportunidad. Hoy te muestro que no es humo.
+
+Hay empresas pagando entre $5.000 y $15.000 por automatizaciones que hoy podés aprender a construir. No por saber programar: por resolverles un problema concreto.
+
+Te dejo la lista de las 5 que más se pagan ahora mismo 👇
+
+Léela pensando una sola cosa: *¿cuál de estas podría ofrecer yo?*` },
+        { kind: "recurso", label: "Recurso — mandar debajo",
+          text: `📄 *Las 5 automatizaciones por las que las empresas pagan entre $5K y $15K*`,
+          resource: { name: "Las 5 automatizaciones $5K–$15K", url: "https://docs.google.com/document/d/1A5uoaV_2b7ZCD_vSRD_sBjdLcnlBBxd2wyxEhznw2xI/edit" } }
+      ]
+    },
+    {
+      n: "-5 día", h: "La historia de Diego", date: "Jueves 9",
+      belief: 'Rompe: <b>"él es distinto a mí"</b> · el único video de la semana',
+      parts: [
+        { kind: "video", label: "Video de Diego a cámara (60–90 seg) — VALE grabarlo",
+          brief: "Diego cuenta su historia mirando a cámara: llegó con 200 dólares y un carro que era su casa, Uber, paredes… hasta que entendió que el valor no estaba en la tecnología sino en usar IA para resolverle problemas a los negocios, y eso lo llevó a +$500K. Esto conecta MUCHO más en cámara que escrito — por eso es el único video de la semana. El texto de abajo va como pie, para el que no abre el video." },
+        { kind: "texto", label: "Pie del video — se sostiene solo (lo lee más gente que la que abre el video)",
           text: `Hoy te quiero contar de dónde vengo, para que sepas con quién estás hablando.
 
 Llegué a Estados Unidos con 200 dólares y un carro que también era mi casa. Manejé Uber, pinté paredes, hice lo que hubo que hacer.
 
-Después armé una agencia de marketing desde cero. Me fue bien… pero el precio fue alto: trabajaba sin parar, sábados enteros, agotado.
+Después armé un negocio desde cero. Me fue bien… pero el precio fue alto: trabajaba sin parar, agotado.
 
 Hasta que entendí algo que me cambió todo: el valor no estaba en saber de tecnología. Estaba en usar IA para resolverle problemas reales a los negocios.
 
 Ese cambio de cabeza es lo que me llevó a facturar +$500.000 USD el año pasado.
 
-Y todo lo que aprendí haciéndolo, es lo que te voy a enseñar el martes.` },
-        { kind: "video", label: "Video de apoyo — mandar 1 min después del texto",
-          text: `Si querés ver cómo escalé la agencia antes de la IA, te dejo este video 👇
-
-Es largo, pero te da el contexto completo de dónde salió todo esto.`,
-          resource: { name: "Video: cómo escaló la agencia", url: "https://www.youtube.com/watch?v=3xl2vpj6a5g" } }
+Y todo lo que aprendí haciéndolo, es lo que te voy a enseñar el martes.` }
       ]
     },
     {
-      n: "-3 día", h: "No necesitás programar", date: "Sábado 11",
-      belief: 'Rompe: <b>"es muy técnico"</b> + entrega una micro-victoria',
+      n: "-4 día", h: "No necesitás programar", date: "Viernes 10",
+      belief: 'Rompe: <b>"es muy técnico"</b> + una micro-victoria',
       parts: [
         { kind: "texto", label: "El reframe — se sostiene solo",
           text: `Hay una frase que repito todo el tiempo en la academia:
@@ -244,22 +259,20 @@ Si una automatización le ahorra tiempo, le consigue clientes o le ordena el cao
 Por eso no necesitás saber programar para entrar a esto. Necesitás saber mirar un negocio y ver qué le duele.
 
 El martes te muestro los agentes que hacen el trabajo técnico por vos.` },
-        { kind: "recurso", label: "Recurso — mandar debajo del texto",
-          text: `Y para que no llegues con las manos vacías, te dejo algo para que juegues este finde:
+        { kind: "recurso", label: "Recurso — mandar debajo",
+          text: `Y para que lo compruebes tú mismo este finde, te dejo algo:
 
-🤖 *GPT "Asesor de Negocios"* — le contás de un negocio y te tira ideas de qué mejorarle con IA. Es el mismo que uso yo para arrancar.
+🤖 *GPT "Asesor de Negocios"* — le cuentas de un negocio y te tira ideas de qué mejorarle con IA. Sin saber nada técnico. Es el mismo que uso yo para arrancar.
 
-Probalo con un negocio que conozcas y contame en el grupo qué te tiró.`,
-          resource: { name: "GPT Asesor de Negocios", url: "" } },
-        { kind: "video", label: "Opcional — solo si está grabado",
-          brief: "Loom de Agustín, 2 min, mostrando UN agente trabajando. Teaser de lo que se ve en vivo el martes. Si no está, se saltea sin problema." }
+Pruébalo con un negocio que conozcas y cuéntame en el grupo qué te tiró.`,
+          resource: { name: "GPT Asesor de Negocios Diego", url: "https://chatgpt.com/g/g-68f01033952481919743f78bf81b23ea-asesor-de-negocios-diego-vetencourt" } }
       ]
     },
     {
-      n: "-2 día", h: "Sí podés conseguir clientes", date: "Domingo 12",
-      belief: 'Rompe: <b>"no voy a poder venderle a nadie"</b> — prueba social + tarea',
+      n: "-3 día", h: "Sí podés conseguir clientes", date: "Sábado 11",
+      belief: 'Rompe: <b>"no voy a poder venderle a nadie"</b> — prueba social',
       parts: [
-        { kind: "caso", label: "El caso real — protagonista del día",
+        { kind: "caso", label: "El caso real — se sostiene solo",
           text: `La duda que más me llega es esta: "Diego, ¿y cómo consigo clientes?"
 
 Te cuento de Alejandra. Entró sin saber nada técnico. Lo único que hizo distinto fue entender que se puede vender primero y aprender después.
@@ -273,9 +286,25 @@ Ese mapa es lo que te doy el martes.` },
           text: `Si querés ir adelantando el "cómo consigo clientes", te dejo esta guía:
 
 📄 *Cómo conseguir tu primer cliente con IA*`,
-          resource: { name: "Adquisición de Clientes con IA (Gamma)", url: "https://gamma.app/docs/Adquisicion-de-Clientes-con-IA-Conquista-el-Mercado-Digital-nj5uvh1qqf1j9lb" } },
+          resource: { name: "Adquisición de Clientes con IA", url: "https://gamma.app/docs/Adquisicion-de-Clientes-con-IA-Conquista-el-Mercado-Digital-nj5uvh1qqf1j9lb" } }
+      ]
+    },
+    {
+      n: "-2 día", h: "El mapa + tu tarea", date: "Domingo 12",
+      belief: 'Prepara la clase: qué van a ver + los deja con tarea',
+      parts: [
+        { kind: "texto", label: "El adelanto del mapa — se sostiene solo",
+          text: `Pasado mañana es la clase. Te adelanto lo que te vas a llevar.
+
+Un mapa de 3 fases para ganar dinero con IA:
+
+1. Crear UNA solución que alguien pague
+2. Encontrar a quién ayudar y venderle
+3. Delegar, automatizar y escalar
+
+No vengas a mirar. Vení a arrancar.` },
         { kind: "ejercicio", label: "Ejercicio — mandar aparte, más tarde",
-          text: `Te dejo una tarea chica para el martes 👇
+          text: `Te dejo una tarea chica para llegar listo 👇
 
 Pensá en un negocio que conozcas bien (el de un amigo, uno del barrio, el tuyo).
 
@@ -363,8 +392,8 @@ Llegá con eso al martes y lo trabajamos en vivo.` }
     h.className = "day-block";
     h.innerHTML = `
       <div class="day">
-        <div class="day-top"><span class="day-n">-1 día</span><h2>Calentamiento final</h2><span class="date">· Lunes 13 + martes 14</span></div>
-        <p class="belief">Desde el lunes arranca la otra secuencia — esa ya está armada y no se toca.</p>
+        <div class="day-top"><span class="day-n">-1 y 0</span><h2>Calentamiento final</h2><span class="date">· Lunes 13 + martes 14</span></div>
+        <p class="belief">Los últimos 2 días (lunes + martes) los maneja la página v1 — esa ya está armada y no se toca.</p>
       </div>
       <div class="handoff">
         <p>El lunes y el martes se manejan con la página de calentamiento (oportunidad → historia → regalo → cuenta regresiva del vivo). La nutrición de estos 5 días entrega ahí.</p>
