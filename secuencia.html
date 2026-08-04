@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Secuencia completa — Webinar</title>
+<style>
+  :root {
+    --ground: #EFF3EF; --surface: #FFFFFF; --ink: #14201C; --ink-soft: #5C6D66;
+    --ink-faint: #8A9992; --rule: #DBE3DD; --accent: #0B6E5B; --accent-ink: #FFFFFF;
+    --accent-soft: #DBEBE4; --live: #A93A1C; --live-soft: #F6E3DB;
+    --amber: #9A6B12; --amber-soft: #F3E7CE; --bubble: #E6F2DF; --bubble-rule: #D2E4C8;
+    --shadow: 0 1px 2px rgba(20,32,28,.06), 0 8px 24px -16px rgba(20,32,28,.3);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0C1411; --surface: #131E1A; --ink: #E3EBE7; --ink-soft: #90A29A;
+      --ink-faint: #6B7C75; --rule: #223129; --accent: #46C4A2; --accent-ink: #06231C;
+      --accent-soft: #16332B; --live: #EC7A50; --live-soft: #33201A;
+      --amber: #D6A64C; --amber-soft: #2E2413; --bubble: #123F34; --bubble-rule: #1B5648;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -16px rgba(0,0,0,.8);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #0C1411; --surface: #131E1A; --ink: #E3EBE7; --ink-soft: #90A29A;
+    --ink-faint: #6B7C75; --rule: #223129; --accent: #46C4A2; --accent-ink: #06231C;
+    --accent-soft: #16332B; --live: #EC7A50; --live-soft: #33201A;
+    --amber: #D6A64C; --amber-soft: #2E2413; --bubble: #123F34; --bubble-rule: #1B5648;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -16px rgba(0,0,0,.8);
+  }
+  :root[data-theme="light"] {
+    --ground: #EFF3EF; --surface: #FFFFFF; --ink: #14201C; --ink-soft: #5C6D66;
+    --ink-faint: #8A9992; --rule: #DBE3DD; --accent: #0B6E5B; --accent-ink: #FFFFFF;
+    --accent-soft: #DBEBE4; --live: #A93A1C; --live-soft: #F6E3DB;
+    --amber: #9A6B12; --amber-soft: #F3E7CE; --bubble: #E6F2DF; --bubble-rule: #D2E4C8;
+    --shadow: 0 1px 2px rgba(20,32,28,.06), 0 8px 24px -16px rgba(20,32,28,.3);
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 96px; }
+
+  header.masthead { padding: 56px 0 28px; border-bottom: 1px solid var(--rule); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 5.5vw, 42px); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; margin: 0 0 16px; }
+  .standfirst { margin: 0; max-width: 62ch; color: var(--ink-soft); font-size: 16px; }
+  .standfirst strong { color: var(--ink); font-weight: 600; }
+
+  .clocks { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+  .clocks li { display: flex; align-items: baseline; gap: 7px; padding: 7px 12px; background: var(--surface); border: 1px solid var(--rule); border-radius: 999px; font-size: 13px; }
+  .clocks b { font-variant-numeric: tabular-nums; font-weight: 600; letter-spacing: -.01em; }
+  .clocks span { font-size: 14px; letter-spacing: .06em; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+  .legend li { display: flex; align-items: center; gap: 6px; padding: 6px 11px; background: var(--surface); border: 1px solid var(--rule); border-radius: 999px; font-size: 12.5px; color: var(--ink-soft); }
+
+  .linkstate { display: flex; align-items: flex-start; gap: 10px; margin: 22px 0 0; padding: 14px 16px; background: var(--live-soft); border: 1px solid var(--live); border-radius: 12px; font-size: 14px; color: var(--live); }
+  .linkstate.ready { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .linkstate b { font-weight: 700; } .linkstate p { margin: 0; }
+  .linkstate .url { font-family: var(--mono); font-size: 13px; overflow-wrap: anywhere; }
+  .linkstate code { font-family: var(--mono); font-size: 13px; font-weight: 700; }
+
+  .day { margin: 52px 0 20px; }
+  .day-top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .day-n { font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 3px 9px; border-radius: 6px; white-space: nowrap; }
+  .day-n.ev { color: var(--live); background: var(--live-soft); }
+  .day h2 { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 0; }
+  .day .belief { margin: 8px 0 0; font-size: 14px; color: var(--ink-soft); }
+  .day .belief b { color: var(--live); font-weight: 600; }
+
+  .parts { display: flex; flex-direction: column; gap: 14px; }
+  .part { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 16px; box-shadow: var(--shadow); transition: opacity .2s ease; }
+  .part.sent { opacity: .45; } .part.sent:hover { opacity: 1; }
+
+  .part-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; letter-spacing: .02em; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+  .badge.texto { background: var(--bubble); color: var(--accent); }
+  .badge.video { background: var(--live-soft); color: var(--live); }
+  .badge.recurso { background: var(--accent-soft); color: var(--accent); }
+  .badge.encuesta, .badge.caso { background: var(--amber-soft); color: var(--amber); }
+  .badge.ejercicio { background: var(--accent-soft); color: var(--accent); }
+  .badge.mensaje { background: var(--bubble); color: var(--accent); }
+  .time { font-family: var(--mono); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; padding: 4px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
+  .time.urgent { background: var(--live-soft); color: var(--live); }
+  .part-label { font-size: 13px; color: var(--ink-soft); flex: 1; min-width: 100px; }
+  .pair { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-faint); border: 1px dashed var(--rule); border-radius: 999px; padding: 3px 8px; white-space: nowrap; }
+
+  .bubble { position: relative; background: var(--bubble); border: 1px solid var(--bubble-rule); border-radius: 10px 10px 10px 2px; padding: 12px 14px; font-size: 15px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .bubble strong { font-weight: 700; }
+
+  .brief { display: flex; gap: 9px; padding: 12px 14px; border: 1px dashed var(--live); border-radius: 10px; background: var(--live-soft); color: var(--live); font-size: 13.5px; line-height: 1.5; }
+  .brief b { font-weight: 700; }
+
+  .attach { display: flex; gap: 8px; align-items: flex-start; margin-top: 10px; padding: 10px 12px; border: 1px dashed var(--live); border-radius: 8px; background: var(--live-soft); color: var(--live); font-size: 13px; font-weight: 600; }
+
+  .resource { display: flex; align-items: center; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .res-chip { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 8px; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); background: var(--accent-soft); }
+  .res-chip:hover { filter: brightness(1.05); }
+  .res-chip.todo { border-style: dashed; border-color: var(--amber); color: var(--amber); background: var(--amber-soft); }
+
+  .part-foot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+  button { font-family: inherit; font-size: 13px; font-weight: 600; border-radius: 8px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); padding: 10px 14px; cursor: pointer; transition: background .12s, border-color .12s, color .12s; }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .copy { flex: none; min-height: 44px; padding-inline: 20px; }
+  .copy.done { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .check { display: flex; align-items: center; gap: 7px; margin-left: auto; min-height: 44px; font-size: 13px; color: var(--ink-soft); cursor: pointer; user-select: none; }
+  .check input { accent-color: var(--accent); width: 18px; height: 18px; cursor: pointer; }
+  .missing-link { font-size: 12px; color: var(--live); font-weight: 600; }
+
+  .raw { display: none; width: 100%; margin-top: 10px; padding: 12px; font-family: var(--mono); font-size: 14px; line-height: 1.5; color: var(--ink); background: var(--ground); border: 1px solid var(--accent); border-radius: 8px; resize: vertical; -webkit-user-select: text; user-select: text; }
+  .part.manual .raw { display: block; }
+  .part.manual .raw-hint { display: flex; gap: 6px; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--accent); }
+  .raw-hint { display: none; }
+
+  .notes { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--rule); }
+  .notes h2 { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 0 0 16px; }
+  .notes ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 12px; }
+  .notes li { color: var(--ink-soft); } .notes b { color: var(--ink); font-weight: 600; }
+
+  #toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); background: var(--ink); color: var(--ground); font-size: 14px; font-weight: 600; padding: 11px 18px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s; z-index: 50; }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 14px 72px; }
+    header.masthead { padding: 36px 0 22px; }
+    .day { margin: 40px 0 16px; }
+    .part { padding: 14px; } .copy { flex: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Secuencia completa · 7 días</p>
+    <h1>Antes y durante el webinar</h1>
+    <p class="standfirst">
+      Todo en orden, del día -7 hasta el minuto 15 del vivo. Contá para atrás desde el día del evento.
+      Tocá <strong>Copiar</strong> en cada mensaje y pegá en el grupo tal cual: ya viene con la negrita
+      y los saltos de línea puestos.
+    </p>
+    <p class="standfirst" style="margin-top:12px">
+      <strong>Un solo video de Diego en toda la semana</strong> — el de la historia. Un mensaje escrito
+      lo lee más gente que la que abre un video, así que el video se reserva para lo único que conecta
+      de verdad en cámara. <strong>El link del vivo no sale antes del día 0 a las 6:45 PM.</strong>
+    </p>
+    <ul class="clocks">
+      <li><b>7:00 PM</b> <span>🇺🇸 🇻🇪 🇨🇱 🇩🇴</span></li>
+      <li><b>6:00 PM</b> <span>🇨🇴 🇵🇪 🇪🇨</span></li>
+      <li><b>5:00 PM</b> <span>🇲🇽</span></li>
+      <li><b>8:00 PM</b> <span>🇦🇷</span></li>
+    </ul>
+    <ul class="legend">
+      <li>✍️ Texto</li><li>🎥 Video</li><li>🎁 Recurso</li><li>📊 Encuesta</li><li>✏️ Ejercicio</li><li>💬 Mensaje del día</li>
+    </ul>
+    <div class="linkstate" id="linkstate"></div>
+  </header>
+
+  <div id="days"></div>
+
+  <section class="notes">
+    <h2>Cómo se manda</h2>
+    <ul>
+      <li><b>Días -7 a -2:</b> un toque por día, cualquier momento entre el mediodía y la tarde (hora Miami). Un recurso por día, no dos.</li>
+      <li><b>Los 🎥 con fondo naranja son instrucciones para grabar</b>, no mensajes para pegar. El mensaje para pegar siempre es la burbuja verde.</li>
+      <li><b>Si el video del día -5 no está grabado, mandá solo el texto:</b> cuenta la historia completa y lo lee más gente igual.</li>
+      <li><b>Día 0:</b> acá sí importan los horarios. Los que dicen <b>+1 min</b> van pegados al anterior (dos mensajes cortos rinden más que uno largo).</li>
+      <li><b>El link recién sale a las 6:45 PM del día 0.</b> Antes no se comparte con nadie.</li>
+      <li>Marcá <b>Enviado</b> a medida que avanzás, así no se pierde ninguno.</li>
+    </ul>
+  </section>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // Cuando exista el link del vivo, va acá. Los mensajes del día 0 lo toman solos.
+  const LIVE_LINK = "";
+
+  const DAYS = [
+    { n: "-7 día", h: "La oportunidad", belief: "Abre el bucle: por qué AHORA", parts: [
+      { kind: "texto", label: "El mensaje de apertura — se manda tal cual",
+        text: `Faltan 7 días para la clase y quiero que llegues con la cabeza en el lugar correcto.
+
+Estos meses me pasó algo raro: cada vez más negocios me escriben pidiendo IA y no saben a quién contratarle. La demanda es enorme y la gente que sabe resolverlo es poquísima.
+
+Cuando eso pasa, se abre una ventana. Y no dura para siempre.
+
+El día del webinar te muestro cómo se construye un negocio justo ahí adentro.
+
+📅 *7:00 PM* 🇺🇸 — guárdate la fecha, ya estás dentro del grupo.` },
+      { kind: "encuesta", label: "Mandar como encuesta de WhatsApp (aparte)",
+        text: `Antes de la clase quiero entenderte mejor. ¿Qué es lo que MÁS te traba hoy con la IA?
+
+🔵 Sé que sirve pero no sé qué vender
+🔵 No sé conseguir clientes
+🔵 Me parece muy técnico
+🔵 No tengo tiempo` }
+    ]},
+    { n: "-6 día", h: "Lo que ya se paga", belief: 'Rompe: <b>"la IA no da plata de verdad"</b>', parts: [
+      { kind: "texto", label: "El mensaje — se sostiene solo",
+        text: `Ayer te hablé de la oportunidad. Hoy te muestro que no es humo.
+
+Hay empresas pagando entre $5.000 y $15.000 por automatizaciones que hoy podés aprender a construir. No por saber programar: por resolverles un problema concreto.
+
+Te dejo la lista de las 5 que más se pagan ahora mismo 👇
+
+Léela pensando una sola cosa: *¿cuál de estas podría ofrecer yo?*` },
+      { kind: "recurso", label: "Recurso — mandar debajo",
+        text: `📄 *Las 5 automatizaciones por las que las empresas pagan entre $5K y $15K*`,
+        resource: { name: "Las 5 automatizaciones $5K–$15K", url: "https://docs.google.com/document/d/1A5uoaV_2b7ZCD_vSRD_sBjdLcnlBBxd2wyxEhznw2xI/edit" } }
+    ]},
+    { n: "-5 día", h: "La historia de Diego", belief: 'Rompe: <b>"él es distinto a mí"</b> · el único video de la semana', parts: [
+      { kind: "video", label: "Video de Diego a cámara (60–90 seg) — VALE grabarlo",
+        brief: "Diego cuenta su historia mirando a cámara: llegó con 200 dólares y un carro que era su casa, Uber, paredes… hasta que entendió que el valor no estaba en la tecnología sino en usar IA para resolverle problemas a los negocios, y eso lo llevó a +$500K. Esto conecta MUCHO más en cámara que escrito — por eso es el único video de la semana. El texto de abajo va como pie, para el que no abre el video." },
+      { kind: "texto", label: "Pie del video — se sostiene solo (lo lee más gente que la que abre el video)",
+        text: `Hoy te quiero contar de dónde vengo, para que sepas con quién estás hablando.
+
+Llegué a Estados Unidos con 200 dólares y un carro que también era mi casa. Manejé Uber, pinté paredes, hice lo que hubo que hacer.
+
+Después armé un negocio desde cero. Me fue bien… pero el precio fue alto: trabajaba sin parar, agotado.
+
+Hasta que entendí algo que me cambió todo: el valor no estaba en saber de tecnología. Estaba en usar IA para resolverle problemas reales a los negocios.
+
+Ese cambio de cabeza es lo que me llevó a facturar +$500.000 USD el año pasado.
+
+Y todo lo que aprendí haciéndolo, es lo que te voy a enseñar el día de la clase.` }
+    ]},
+    { n: "-4 día", h: "No necesitás programar", belief: 'Rompe: <b>"es muy técnico"</b> + una micro-victoria', parts: [
+      { kind: "texto", label: "El reframe — se sostiene solo",
+        text: `Hay una frase que repito todo el tiempo en la academia:
+
+*Las empresas no compran IA. Compran resultados.*
+
+Si una automatización le ahorra tiempo, le consigue clientes o le ordena el caos, ahí está el valor. La IA es solo la herramienta.
+
+Por eso no necesitás saber programar para entrar a esto. Necesitás saber mirar un negocio y ver qué le duele.
+
+En la clase te muestro los agentes que hacen el trabajo técnico por vos.` },
+      { kind: "recurso", label: "Recurso — mandar debajo",
+        text: `Y para que lo compruebes tú mismo este finde, te dejo algo:
+
+🤖 *GPT "Asesor de Negocios"* — le cuentas de un negocio y te tira ideas de qué mejorarle con IA. Sin saber nada técnico. Es el mismo que uso yo para arrancar.
+
+Pruébalo con un negocio que conozcas y cuéntame en el grupo qué te tiró.`,
+        resource: { name: "GPT Asesor de Negocios Diego", url: "https://chatgpt.com/g/g-68f01033952481919743f78bf81b23ea-asesor-de-negocios-diego-vetencourt" } }
+    ]},
+    { n: "-3 día", h: "Sí podés conseguir clientes", belief: 'Rompe: <b>"no voy a poder venderle a nadie"</b> — prueba social', parts: [
+      { kind: "caso", label: "El caso real — se sostiene solo",
+        text: `La duda que más me llega es esta: "Diego, ¿y cómo consigo clientes?"
+
+Te cuento de Alejandra. Entró sin saber nada técnico. Lo único que hizo distinto fue entender que se puede vender primero y aprender después.
+
+Vendió su primer cliente en menos de 30 días. Sin dominar ninguna herramienta todavía.
+
+No fue magia. Fue tener un método simple y un mapa de qué hacer.
+
+Ese mapa es lo que te doy en la clase.` },
+      { kind: "recurso", label: "Recurso — mandar debajo",
+        text: `Si querés ir adelantando el "cómo consigo clientes", te dejo esta guía:
+
+📄 *Cómo conseguir tu primer cliente con IA*`,
+        resource: { name: "Adquisición de Clientes con IA", url: "https://gamma.app/docs/Adquisicion-de-Clientes-con-IA-Conquista-el-Mercado-Digital-nj5uvh1qqf1j9lb" } }
+    ]},
+    { n: "-2 día", h: "El mapa + tu tarea", belief: "Prepara la clase: qué van a ver + los deja con tarea", parts: [
+      { kind: "texto", label: "El adelanto del mapa — se sostiene solo",
+        text: `En dos días es la clase. Te adelanto lo que te vas a llevar.
+
+Un mapa de 3 fases para ganar dinero con IA:
+
+1. Crear UNA solución que alguien pague
+2. Encontrar a quién ayudar y venderle
+3. Delegar, automatizar y escalar
+
+No vengas a mirar. Vení a arrancar.` },
+      { kind: "ejercicio", label: "Ejercicio — mandar aparte, más tarde",
+        text: `Te dejo una tarea chica para llegar listo 👇
+
+Pensá en un negocio que conozcas bien (el de un amigo, uno del barrio, el tuyo).
+
+Ahora preguntate: ¿qué tarea repetitiva hace todos los días que se podría mejorar con IA?
+
+No busques la idea perfecta. Buscá un problema real.
+
+Llegá con eso a la clase y lo trabajamos en vivo.` }
+    ]},
+    { n: "-1 día", h: "El día antes", belief: "Arranca el calentamiento: oportunidad → historia → regalo", parts: [
+      { kind: "mensaje", time: "12:00 PM", label: "La oportunidad",
+        text: `Quiero contarte por qué armamos la clase de mañana.
+
+Estos últimos meses me pasó algo raro: cada vez más negocios me escriben pidiendo lo mismo. Quieren usar IA, saben que la necesitan, y no tienen idea de por dónde empezar ni a quién contratarle.
+
+Del otro lado hay poquísima gente que sepa resolvérselos.
+
+Eso es una ventana. Y las ventanas no quedan abiertas para siempre.
+
+Mañana te muestro cómo se construye un negocio ahí adentro.
+
+📅 *Mañana, 7:00 PM* 🇺🇸` },
+      { kind: "mensaje", time: "5:00 PM", pair: "2A", label: "La falsa creencia",
+        text: `*"Diego, para esto hay que saber programar."*
+
+Es lo que más me escriben. Y es falso.
+
+Yo llegué a Estados Unidos con 200 dólares y un carro que también era mi casa. Manejé Uber, pinté paredes, hice lo que hubo que hacer.
+
+No tengo estudios de tecnología. No sé programar y nunca aprendí.
+
+Lo que sí aprendí fue otra cosa: a mirar un negocio, ver dónde pierde plata o tiempo, y usar IA para resolverlo.
+
+Eso es lo que la gente paga. Nadie paga código. Pagan soluciones.` },
+      { kind: "mensaje", time: "+1 min", pair: "2B", label: "El mapa de 3 fases",
+        text: `Ese cambio de cabeza es lo que me llevó a *+$500.000 USD* el año pasado.
+
+Mañana te doy el mapa completo. Son 3 fases:
+
+1️⃣ Aprender lo justo y crear UNA solución que alguien pague
+2️⃣ Encontrar a quién ayudar y venderle
+3️⃣ Delegar, automatizar y conseguir tu aliado
+
+Y mi socio Agustín va a poner los agentes a trabajar *EN VIVO*. No contados. Funcionando.
+
+📅 *Mañana, 7:00 PM* 🇺🇸` },
+      { kind: "mensaje", time: "9:00 PM", label: "El regalo + pedido de reacción",
+        text: `Una cosa antes de que cierres el día.
+
+Mañana, al final de la clase, *regalamos los mismos agentes* que vas a ver funcionando en vivo. Los mismos que usamos nosotros en la agencia.
+
+Gratis. Sin letra chica.
+
+Pero solo para quien esté en vivo *hasta el final*. No los mando después ni por privado al que no estuvo.
+
+✋ *Si vas a estar mañana, reacciona a este mensaje.*
+
+Así te mando el link directo por aquí apenas abramos.` }
+    ]},
+    { n: "Día 0", ev: true, h: "El día del evento", belief: "Cuenta regresiva del vivo · acá sí importan los horarios", parts: [
+      { kind: "mensaje", time: "11:00 AM", pair: "4A", label: "Hoy es el día — 8 h antes",
+        text: `*HOY es el día* ☀️
+
+En unas horas te muestro cómo se gana dinero real con IA sin ser técnico.
+
+⏰ *7:00 PM* 🇺🇸 🇻🇪 🇨🇱 🇩🇴
+⏰ *6:00 PM* 🇨🇴 🇵🇪 🇪🇨
+⏰ *5:00 PM* 🇲🇽
+⏰ *8:00 PM* 🇦🇷
+
+✋ Reacciona si vas a estar y te paso el link por aquí.` },
+      { kind: "mensaje", time: "+1 min", pair: "4B", label: "Los cuatro agentes",
+        text: `Lo que vas a ver hoy, todo *en vivo*:
+
+🤖 Un agente que diagnostica cualquier negocio con solo pasarle un link
+🤖 Un agente que te construye la página web de un cliente
+🤖 Un agente que te busca los clientes y te arma la propuesta
+🤖 Un agente que te hace el contenido
+
+Vas a ver el resultado en pantalla. No una diapositiva contándotelo.
+
+Y al final, *los agentes son tuyos*.` },
+      { kind: "mensaje", time: "3:00 PM", label: "Agenda de la clase — 4 h antes",
+        text: `*Faltan 4 horas.* Así viene armada la clase:
+
+🔹 Por qué esta es la mejor oportunidad de la década (y cómo la entendí yo)
+🔹 Agustín pone los agentes a trabajar en vivo — esta es la parte que le vuela la cabeza a todo el mundo
+🔹 Cómo escalas esto sin volverte empleado de tu propio negocio
+
+Mi objetivo es que salgas con un mapa claro, no con inspiración que se te pasa mañana.
+
+Ten algo a mano para tomar notas.
+
+⏰ *HOY 7:00 PM* 🇺🇸 · El link lo suelto aquí 15 minutos antes.` },
+      { kind: "mensaje", time: "6:00 PM", urgent: true, label: "Urgencia — 1 h antes",
+        text: `⏳ *Falta 1 hora.*
+
+Un dato para que lo pienses mientras tanto:
+
+Casi todo el mundo usa la IA para escribir un correo o resumir un texto. Un puñado muy chiquito la usa para vender soluciones y facturar miles al mes.
+
+La diferencia entre un grupo y el otro no es talento. Tampoco es saber programar.
+
+Es tener el mapa.
+
+Eso es lo que te doy hoy.
+
+📍 *7:00 PM* 🇺🇸 — deja el celular y siéntate en la computadora. Vale la pena.` },
+      { kind: "mensaje", time: "6:20 PM", urgent: true, label: "Preparación — 40 min antes",
+        text: `⏳ *Faltan 40 minutos.*
+
+Ya estoy conectado terminando de preparar todo. ¿Tú estás listo?
+
+Tres cosas para que le saques el jugo:
+
+✅ Ponte en la computadora, no en el celular
+✅ Ten a mano dónde tomar notas
+✅ Búscate un lugar sin distracciones
+
+El link lo suelto aquí en un rato. No te muevas.` },
+      { kind: "mensaje", time: "6:45 PM", urgent: true, needsLink: true, label: "El link — 15 min antes",
+        text: `🔴 *Arrancamos en 15 minutos.*
+
+Aquí está el link 👇
+
+[LINK]
+
+Entra ahora y saluda en el chat, así te veo.
+
+Recuerda: los agentes se entregan *al final* y solo para quien esté en vivo. No te salgas antes.` },
+      { kind: "mensaje", time: "6:55 PM", urgent: true, needsLink: true, label: "Abrimos la sala — 5 min antes",
+        text: `🔴 *YA ESTAMOS ADENTRO*
+
+Entra ahora y ve saludando en el chat 👇
+
+[LINK]
+
+Arrancamos en 5 minutos, en punto. No quiero que te pierdas la primera parte.` },
+      { kind: "mensaje", time: "7:15 PM", urgent: true, needsLink: true, label: "Último llamado — 15 min después",
+        attach: "Adjuntá una captura de la pantalla en vivo junto con este mensaje.",
+        text: `Llevamos 15 minutos en vivo y todavía no llegamos a la mejor parte.
+
+En un rato Agustín pone los agentes a trabajar en pantalla y ahí se le acomoda la cabeza a todo el mundo.
+
+¿De verdad te lo vas a perder?
+
+[LINK]` }
+    ]}
+  ];
+
+  const STORE_SENT = "aibx-secuencia-sent";
+  const liveLink = LIVE_LINK.trim();
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const renderBold = (s) => esc(s).replace(/\*([^*\n]+)\*/g, "<strong>$1</strong>");
+  const resolve = (t) => t.replace(/\[LINK\]/g, liveLink || "[LINK]");
+  const BADGE = { texto: "✍️ Texto", video: "🎥 Video", recurso: "🎁 Recurso", encuesta: "📊 Encuesta", caso: "🏆 Caso real", ejercicio: "✏️ Ejercicio", mensaje: "💬 Mensaje" };
+
+  const PARTS = {};
+  const toastEl = document.getElementById("toast");
+  let toastTimer;
+  function toast(m) { toastEl.textContent = m; toastEl.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1900); }
+  function loadSent() { try { return new Set(JSON.parse(localStorage.getItem(STORE_SENT) || "[]")); } catch { return new Set(); } }
+  function saveSent(s) { try { localStorage.setItem(STORE_SENT, JSON.stringify([...s])); } catch {} }
+  const sent = loadSent();
+
+  function build() {
+    const root = document.getElementById("days");
+    root.innerHTML = "";
+    DAYS.forEach((day, di) => {
+      const sec = document.createElement("section");
+      sec.innerHTML = `
+        <div class="day">
+          <div class="day-top">
+            <span class="day-n${day.ev ? " ev" : ""}">${esc(day.n)}</span>
+            <h2>${esc(day.h)}</h2>
+          </div>
+          <p class="belief">${day.belief}</p>
+        </div>
+        <div class="parts"></div>`;
+      const parts = sec.querySelector(".parts");
+
+      day.parts.forEach((p, pi) => {
+        const id = `d${di}p${pi}`;
+        const card = document.createElement("article");
+        card.className = "part" + (p.text && sent.has(id) ? " sent" : "");
+        const body = resolve(p.text || "");
+        const pending = p.needsLink && !liveLink;
+
+        const resHtml = p.resource
+          ? `<div class="resource">${
+              p.resource.url
+                ? `<a class="res-chip" href="${esc(p.resource.url)}" target="_blank" rel="noopener">🔗 ${esc(p.resource.name)}</a>`
+                : `<span class="res-chip todo">⚠️ ${esc(p.resource.name)} — completar link</span>`
+            }</div>` : "";
+
+        let head = `<div class="part-head"><span class="badge ${p.kind}">${BADGE[p.kind]}</span>`;
+        if (p.time) head += `<span class="time${p.urgent ? " urgent" : ""}">${esc(p.time)}</span>`;
+        head += `<span class="part-label">${esc(p.label)}</span>`;
+        if (p.pair) head += `<span class="pair">Mensaje ${esc(p.pair)}</span>`;
+        head += `</div>`;
+
+        let inner = head;
+        if (p.brief && !p.text) {
+          inner += `<div class="brief"><span>🎬</span><span><b>Para grabar:</b> ${esc(p.brief)}</span></div>`;
+        } else {
+          PARTS[id] = body;
+          inner += `<div class="bubble">${renderBold(body)}</div>${resHtml}
+            ${p.attach ? `<div class="attach"><span>📎</span><span>${esc(p.attach)}</span></div>` : ""}
+            <div class="part-foot">
+              <button class="copy" data-id="${id}">Copiar</button>
+              ${pending ? `<span class="missing-link">Ojo: todavía dice [LINK]</span>` : ""}
+              <label class="check"><input type="checkbox" data-check="${id}" ${sent.has(id) ? "checked" : ""}/> Enviado</label>
+            </div>
+            <div class="raw-hint"><span>👇</span><span>Tu navegador no deja copiar solo. Mantené presionado el texto, "Seleccionar todo" y copiá.</span></div>
+            <textarea class="raw" readonly rows="${body.split("\n").length + 1}" aria-label="Texto para copiar a mano">${esc(body)}</textarea>`;
+        }
+        card.innerHTML = inner;
+        parts.appendChild(card);
+      });
+      root.appendChild(sec);
+    });
+
+    const st = document.getElementById("linkstate");
+    if (liveLink) {
+      st.classList.add("ready");
+      st.innerHTML = `<span>🟢</span><p><b>Link del vivo cargado.</b> Ya está puesto en los mensajes del día 0.<br><span class="url">${esc(liveLink)}</span></p>`;
+    } else {
+      st.innerHTML = `<span>⚠️</span><p><b>El link del vivo todavía no está.</b> En los mensajes del día 0 vas a ver <code>[LINK]</code>. Apenas Agustín lo tenga, esta misma página queda actualizada: refrescá y aparece solo.</p>`;
+    }
+  }
+
+  const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(text); return true; } catch {}
+    }
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;";
+    document.body.appendChild(ta);
+    const sel = document.getSelection();
+    const prev = sel && sel.rangeCount ? sel.getRangeAt(0) : null;
+    let ok = false;
+    try {
+      if (isIOS()) {
+        ta.contentEditable = "true"; ta.readOnly = false;
+        const r = document.createRange(); r.selectNodeContents(ta);
+        sel.removeAllRanges(); sel.addRange(r); ta.setSelectionRange(0, text.length);
+      } else { ta.select(); }
+      ok = document.execCommand("copy");
+    } catch {}
+    ta.remove();
+    if (prev && sel) { sel.removeAllRanges(); sel.addRange(prev); }
+    return ok;
+  }
+
+  document.addEventListener("click", async (e) => {
+    const btn = e.target.closest(".copy");
+    if (!btn) return;
+    const id = btn.dataset.id;
+    const card = btn.closest(".part");
+    const ok = await copyText(PARTS[id]);
+    if (ok) {
+      card.classList.remove("manual");
+      btn.textContent = "Copiado ✓"; btn.classList.add("done");
+      setTimeout(() => { btn.textContent = "Copiar"; btn.classList.remove("done"); }, 1600);
+      return;
+    }
+    card.classList.add("manual");
+    const raw = card.querySelector(".raw");
+    raw.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    raw.focus(); raw.setSelectionRange(0, raw.value.length);
+    toast("Copiá el texto de abajo a mano");
+  });
+
+  document.addEventListener("change", (e) => {
+    const box = e.target.closest("[data-check]");
+    if (!box) return;
+    const id = box.dataset.check;
+    box.checked ? sent.add(id) : sent.delete(id);
+    saveSent(sent);
+    box.closest(".part").classList.toggle("sent", box.checked);
+  });
+
+  build();
+</script>
+</body>
+</html>
